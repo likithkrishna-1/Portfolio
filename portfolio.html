@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Likith K | Frontend Engineer</title>
+<link rel="stylesheet" href="style1.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">LIKITH K</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero reveal">
+    <h1>I design systems.<br>I build interfaces.<br>I engineer experiences.</h1>
+    <p>Frontend Engineer focused on structured UI architecture and performance optimization.</p>
+    <img src="photo.jpeg" class="profile">
+</section>
+
+<section id="about" class="reveal">
+    <div class="big-title">About</div>
+    <div class="content">
+        I am a frontend-focused developer with hands-on experience building structured and responsive web applications using HTML, CSS, and JavaScript.
+        <br><br>
+        I approach development with an engineering mindset — breaking problems into smaller components and structuring reusable UI sections.
+        <br><br>
+        Currently expanding my knowledge in advanced JavaScript concepts and modern frontend practices.
+    </div>
+</section>
+
+<section id="skills" class="reveal">
+    <div class="big-title">Core Competencies</div>
+
+    <div class="skill-item">
+        <strong>HTML & CSS</strong>
+        HTML5 semantic structure<br>
+        CSS Grid & Flexbox<br>
+        Responsive design systems
+    </div>
+
+    <div class="skill-item">
+        <strong>JavaScript</strong>
+        JavaScript fundamentals<br>
+        DOM manipulation<br>
+        UI interaction handling
+    </div>
+
+    <div class="skill-item">
+        <strong>Development Workflow</strong>
+        Git version control<br>
+        Project structuring<br>
+        Deployment via GitHub Pages
+    </div>
+</section>
+
+<section id="experience" class="reveal">
+    <div class="big-title">Experience</div>
+    <div class="exp-box">
+        <strong>Frontend Developer — Independent Projects (2024–Present)</strong>
+        <br><br>
+        • Designed responsive web interfaces<br>
+        • Structured layouts using modern CSS<br>
+        • Implemented modular UI components<br>
+        • Managed repositories using Git workflows
+    </div>
+</section>
+
+<section id="projects" class="reveal">
+    <div class="big-title">Selected Work</div>
+
+    <div class="project">
+        <strong>Developer Portfolio</strong><br>
+        A structured, performance-focused personal portfolio built with scalable layout architecture.
+        <br>
+        <a href="#" target="_blank" class="project-btn primary-btn">Live</a>
+        <a href="#" target="_blank" class="project-btn secondary-btn">Code</a>
+    </div>
+
+    <div class="project">
+        <strong>Restaurant Website</strong><br>
+        A responsive multi-section interface engineered with modern CSS layout systems.
+        <br>
+        <a href="#" target="_blank" class="project-btn primary-btn">Live</a>
+        <a href="#" target="_blank" class="project-btn secondary-btn">Code</a>
+    </div>
+
+    <div class="project">
+        <strong>Python Calculator</strong><br>
+        A modular arithmetic desktop application designed with structured logic.
+        <br>
+        <a href="#" target="_blank" class="project-btn primary-btn">Demo</a>
+        <a href="#" target="_blank" class="project-btn secondary-btn">Code</a>
+    </div>
+</section>
+
+<section id="contact" class="reveal">
+    <div class="big-title">Contact</div>
+    KR Nagar, India<br>
+    likithkkrishna@gmail.com<br>
+    +91 9019235162
+</section>
+
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+
+<script>
+const lenis = new Lenis({ duration:1 });
+function raf(time){
+  lenis.raf(time);
+  requestAnimationFrame(raf);
+}
+requestAnimationFrame(raf);
+
+const reveals = document.querySelectorAll(".reveal");
+window.addEventListener("scroll",()=>{
+  reveals.forEach(el=>{
+    if(el.getBoundingClientRect().top < window.innerHeight-60){
+      el.classList.add("active");
+    }
+  });
+});
+</script>
+
+</body>
+</html>

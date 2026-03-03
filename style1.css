@@ -1,0 +1,168 @@
+<style>
+
+/* ===== GLOBAL ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#0f0f0f;
+    color:#eaeaea;
+    overflow-x:hidden;
+    text-align:center;
+}
+
+/* ===== NAVBAR ===== */
+
+header{
+    position:fixed;
+    width:100%;
+    padding:15px 0;
+    background:#0f0f0f;
+    border-bottom:1px solid #1a1a1a;
+    z-index:1000;
+}
+
+nav a{
+    color:#aaa;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:13px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:white;
+}
+
+.logo{
+    font-weight:600;
+    margin-bottom:5px;
+}
+
+/* ===== SECTIONS ===== */
+
+section{
+    padding:90px 20px 50px;
+    max-width:850px;
+    margin:auto;
+}
+
+section:first-of-type{
+    padding-top:130px;
+}
+
+.big-title{
+    font-size:clamp(26px,4vw,42px);
+    margin-bottom:20px;
+}
+
+.content{
+    font-size:15px;
+    line-height:1.7;
+    color:#bbb;
+}
+
+/* ===== HERO ===== */
+
+.hero h1{
+    font-size:clamp(30px,5vw,50px);
+    line-height:1.2;
+}
+
+.hero p{
+    margin-top:12px;
+    font-size:14px;
+    color:#aaa;
+}
+
+.profile{
+    width:200px;
+    margin-top:25px;
+    border-radius:10px;
+    filter:grayscale(100%);
+    transition:0.4s;
+}
+
+.profile:hover{
+    filter:grayscale(0%);
+    transform:scale(1.05);
+}
+
+/* ===== SKILLS ===== */
+
+.skill-item{
+    margin-bottom:22px;
+    padding-bottom:18px;
+    border-bottom:1px solid #1f1f1f;
+    font-size:14px;
+    line-height:1.6;
+    color:#bbb;
+}
+
+.skill-item strong{
+    display:block;
+    margin-bottom:8px;
+    font-size:15px;
+    color:#fff;
+}
+
+/* ===== EXPERIENCE ===== */
+
+.exp-box{
+    margin-top:15px;
+    font-size:14px;
+    line-height:1.6;
+    color:#bbb;
+}
+
+/* ===== PROJECTS ===== */
+
+.project{
+    margin-bottom:30px;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.project-btn{
+    display:inline-block;
+    padding:6px 14px;
+    font-size:12px;
+    border-radius:20px;
+    text-decoration:none;
+    margin:10px 6px 0;
+    transition:0.3s;
+}
+
+.primary-btn{
+    background:#fff;
+    color:#000;
+}
+
+.secondary-btn{
+    border:1px solid #444;
+    color:#ccc;
+}
+
+.project-btn:hover{
+    transform:translateY(-2px);
+}
+
+/* ===== REVEAL ===== */
+
+.reveal{
+    opacity:0;
+    transform:translateY(15px);
+    transition:0.5s ease;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+</style>
